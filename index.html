@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Aplicación web To-do entre otros..." />
+    <meta name="author" content="NAXXENT ACADEMY AND COLABORATORS" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="icon" href="./assets/img/favicon.ico" type="image/x-icon" />
+    <title>My to-do</title>
+  </head>
+  <body id="container">
+    <header>
+      <h1>Naxxent <span>Academy</span></h1>
+      <nav>
+        <a href="#" rel="noopener noreferrer">Inicio</a>
+        <a href="https://developer.mozilla.org/es/" rel="noopener noreferrer" target="_blank">MDN developer</a>
+        <a href="https://javascriptpatterns.vercel.app/patterns" rel="noopener noreferrer" target="_blank">JavaScript Patterns</a>
+        <a href="https://www.javascripttutorial.net/" rel="noopener noreferrer" target="_blank">JavaScript Tutorial</a>
+        <a href="https://es.javascript.info/" rel="noopener noreferrer" target="_blank">JavaScript Moderno</a>
+      </nav>
+    </header>
+    
+    <main>
+      <aside>
+        <div>
+          <ul>
+            <li>
+              <span class="icons8--todo-list"></span>
+              <a href="">To-do APP</a>
+            </li>
+            <li>
+              <span class="gis--timer"></span>
+              <a href="">Cronometro</a>
+            </li>
+            <li>
+              <span class="solar--calculator-linear"></span>
+              <a href="">Calculadora</a>
+            </li>
+            <li class="menu-options">
+              <span class="mingcute--more-3-line"></span>
+              <a href="">Ver más...</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <ul>
+            <li class="menu-options">
+              <span class="fluent--window-dev-tools-20-regular"></span>
+              <a href="">Herramientas</a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+      
+      <section class="grid-container">
+        <div class="box box4">
+          <div id="todo">
+            <h2>To-do</h2>
+            <div class="position--flex-row">
+              <input type="text" placeholder="Buscar tarea..." />
+              <!-- <button class="btn btn-primary">Agregar</button> -->
+            </div>
+            <ul id="todo-list">
+              <li>
+                <span>Completar tarea Matemáticas</span>
+                <span class="mdi--delete-alert-outline todo-list-delete"></span>
+              </li>
+              <li>
+                <span>Salir de viaje</span>
+                <span class="mdi--delete-alert-outline todo-list-delete"></span>
+              </li>
+              <li>
+                <span>Ir al supermercado de compras</span>
+                <span class="mdi--delete-alert-outline todo-list-delete"></span>
+              </li>
+              <li>
+                <span>Comprar zapatos nuevos</span>
+                <span class="mdi--delete-alert-outline todo-list-delete"></span>
+              </li>
+              <li>
+                <span>Ir al Cine</span>
+                <span class="mdi--delete-alert-outline todo-list-delete"></span>
+              </li>
+            </ul>
+            <div class="position--flex-col add-more">
+              <input type="text" placeholder="Escribe una nueva tarea" />
+              <button class="btn btn-primary">Agregar tarea</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer-custom">
+      <p><span>Naxxent</span> <span>Academy</span> &Iota; Todos los derechos reservados &copy;2025</p>
+    </footer>
+    <script src=""></script>
+  </body>
+</html>

@@ -1,0 +1,276 @@
+@import url('fonts.css');
+@import url('icons.css');
+
+*, *::after, *::before {margin: 0; padding: 0; box-sizing: border-box;}
+
+html{
+  font-family: 'Roboto', 'san-serif';
+  font-weight: 400;
+  font-size: 62.5%;
+}
+
+#container{
+  display: grid;
+  min-height: 100dvh;
+  grid-template-rows: auto 1fr auto;
+}
+
+/* CABECERA */
+header{
+  width: 100%;
+  background-color: #fff;
+  display: flex;
+  justify-content:space-between;
+  align-items:center; 
+  padding: 0 1rem;
+  height: 6rem;
+  border-bottom: .1rem solid #ccc;
+}
+
+header > h1,
+header > h1 > span {
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+header > h1{
+  color: #2666dc;
+}
+
+header > h1 > span {
+  color: #dc2626;
+}
+
+/* NAVEGACION */
+nav{
+  display: flex;
+  gap: 1rem;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 1.4rem;
+  color: #2666dc;
+  font-weight: 300;
+  text-transform: uppercase;
+}
+
+nav a:hover,
+nav a:active {
+  text-decoration: underline;
+  color: #dc2626 !important;
+}
+
+nav a:visited {
+  color: #2666dc;
+}
+
+/* CONTENIDO PRINCIPAL */
+main{
+  display: flex;
+  flex-direction: row;
+  background-color: #f1f1f1;
+}
+
+aside {
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #5581d3;
+  border-right: .1rem solid #ccc;
+}
+
+aside div {
+  margin-left: 2rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+aside div > ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 1rem 0;
+}
+
+aside div ul li {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: .4rem;
+}
+
+aside div ul li a {
+  text-decoration: none;
+  font-size: 1.4rem;
+  color: #fff;
+  transition: all 200ms linear;
+}
+
+aside div ul li a:hover,
+aside div ul li a:active {
+  padding-left: .5rem;
+  color: #dc2626 !important;
+}
+
+aside div ul li a:visited {
+  padding-left: .5rem;
+  color: #fff;
+}
+
+.grid-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* exactamente 4 columnas */
+  gap: 1rem; /* espacio entre cajas */
+  padding: 1rem;
+  background-color: #f1f1f1;
+}
+
+.box {
+  background-color: #352f5b;
+  border: 1px solid #ccc;
+  border-radius: .5rem;
+  padding: 1.5rem;
+  box-shadow: .3rem .2rem .6rem 0 #919191;
+}
+.box1 {
+  grid-column: span 1; /* ocupa 1 columna */
+}
+.box2 {
+  grid-column: span 2; /* ocupa 2 columnas */
+}
+.box3 {
+  grid-column: span 3; /* ocupa 3 columnas */
+}
+.box4 {
+  grid-column: span 4; /* ocupa 4 columnas */
+}
+
+#todo {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#todo h2 {
+  text-align: center;
+  color: #fff;
+  margin: 2rem 0;
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+
+.position--flex-row {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: .5rem;
+}
+.position--flex-col {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .5rem;
+}
+
+.btn {
+  cursor: pointer;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: .2rem;
+  box-shadow: 0.1rem 0.1rem 0.3rem 0 #000000;
+}
+.btn-primary {
+  background-color: #2666dc;
+  color: #fff;
+}
+.btn-primary:hover {
+  background-color: #225ac2;
+}
+.btn-primary:active {
+  background-color: #1b489b;
+}
+
+input {
+  min-width: 20rem;
+  max-width: 40rem;
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: .5rem;
+  font-size: 1rem;
+}
+input[type="text"] {
+  border: 2px solid #5581d3;
+  background-color: #f9f9f9;
+}
+
+#todo-list {
+  min-width: 30rem;
+  max-width: 40rem;
+  width: 100%;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  
+  margin: 1rem 0;
+}
+
+#todo-list li{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #4c4481;
+  padding: 1rem 2rem;
+}
+
+#todo-list li span {
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+.todo-list-delete {
+  cursor: pointer;
+}
+
+.add-more {
+  margin-top: 2rem;
+}
+
+/* PIE DE PAGINA */
+.footer-custom {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+  border-top: .1rem solid #ccc;
+}
+.footer-custom p {
+  font-size: 1.2rem;
+}
+.footer-custom p span {
+  font-weight: 600;
+}
+.footer-custom p > span:first-child {
+  color: #2666dc;
+}
+.footer-custom p > span:nth-child(2) {
+  color: #dc2626;
+  
+}
+ 
